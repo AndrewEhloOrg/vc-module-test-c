@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<module>
+  <id>AndrewEhloOrg.TestC</id>
+  <version>3.800.0</version>
+  <version-tag></version-tag>
+
+  <platformVersion>3.917.3</platformVersion>
+  <dependencies>
+    <dependency id="VirtoCommerce.Xapi" version="3.930.0" />
+  </dependencies>
+
+  <title>AndrewEhloOrg TestC</title>
+  <description>AndrewEhloOrg TestC</description>
+
+  <authors>
+    <author>AndrewEhloOrg</author>
+  </authors>
+  <owners>
+    <owner>AndrewEhloOrg</owner>
+  </owners>
+
+  <projectUrl>https://github.com/AndrewEhloOrg/vc-module-test-c</projectUrl>
+  <iconUrl>Modules/$(AndrewEhloOrg.TestC)/Content/logo.png</iconUrl>
+  <requireLicenseAcceptance>false</requireLicenseAcceptance>
+
+  <assemblyFile>AndrewEhloOrg.TestC.Web.dll</assemblyFile>
+  <moduleType>AndrewEhloOrg.TestC.Web.Module, AndrewEhloOrg.TestC.Web</moduleType>
+
+  <releaseNotes>First version.</releaseNotes>
+  <copyright>Copyright © 2026 AndrewEhloOrg. All rights reserved</copyright>
+  <tags>extension module</tags>
+  <useFullTypeNameInSwagger>false</useFullTypeNameInSwagger>
+</module>

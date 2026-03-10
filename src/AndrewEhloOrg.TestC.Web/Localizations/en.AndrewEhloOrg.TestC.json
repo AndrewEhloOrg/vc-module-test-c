@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "test-c:create": "Create TestC related data",
+    "test-c:read": "View TestC related data",
+    "test-c:update": "Update TestC related data",
+    "test-c:delete": "Delete TestC related data"
+  }
+}
